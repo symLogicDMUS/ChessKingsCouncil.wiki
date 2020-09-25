@@ -1,0 +1,2 @@
+![](https://github.com/symLogicDMUS/ChessKingsCouncil/blob/master/game%20screenshots/Loading%20the%20dragon%20piece.png)
+![](https://github.com/symLogicDMUS/ChessKingsCouncil/blob/master/game%20screenshots/Viewing%20evil%20morty%20range.PNG)
